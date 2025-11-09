@@ -1,143 +1,142 @@
 [
   {
-    "title": "Aplicações de Aprendizado de Máquina na Detecção Precoce de Doenças Cardíacas",
-    "authors": "Ana Silva; Bruno Costa",
-    "affiliation": "Universidade Federal de Exemplo",
-    "abstract": "Este trabalho propõe um modelo de aprendizado de máquina para detectar sinais precoces de doenças cardíacas a partir de sinais vitais e exames de imagem. Resultados mostram precisão promissora em coortes simuladas.",
-    "keywords": "aprendizado de máquina; doenças cardíacas; detecção precoce"
+    "title": "AS CRIPTOMOEDAS COMO INSTRUMENTO DO CRIME DE LAVAGEM DE DINHEIRO",
+    "authors": "FELIPE LUIZ VEDOVATO",
+    "affiliation": "UNIVERSIDADE REGIONAL INTEGRADA DO ALTO URUGUAI E DAS MISSÕES",
+    "abstract": "O estudo pretende avaliar as possiblidades de utilização de criptomoedas na lavagem de dinheiro originário de condutas criminosas. O estudo se justifica porque o avanço tecnológico impactou a humanidade, alterando a forma com que a sociedade se comporta. Entre essas inovações as criptomoedas ganharam seu destaque recentemente, sendo utilizadas como forma pagamentos, transações de valores e ainda como maneira de investir. O Bitcoin, criado em 2009, é a moeda com maior utilização atualmente. Esse dinheiro virtual é peer-to-peer e não depende de emitente para validar e controlar as negociações o que a torna um atrativo para burlar a fiscalização governamental acerca de transferências de valores. Grupos criminosos utilizam desta forma no cometimento do crime de lavagem de dinheiro. O presente trabalho explora dados bibliográficos e documentais sobre essa nova modalidade de transações virtuais e sua utilização como viés tecnológico para o branqueamento de capitais oriundos do cometimento de crimes, para então, assim, analisar as regulamentações existentes, no Brasil e no mundo, que tem como objetivo coibir a utilização deste meio cibernético para o cometimento do crime de lavagem de dinheiro.",
+    "keywords": "Criptomoedas; Bitcoin; Lavagem de dinheiro; Branqueamento"
   },
   {
-    "title": "Redes Neurais Convolucionais para Análise de Imagens Médicas",
-    "authors": "Carla Mendes; Diego Rocha",
-    "affiliation": "Instituto de Tecnologia Médica",
-    "abstract": "As redes neurais convolucionais são utilizadas para segmentação e classificação de imagens médicas. O artigo apresenta arquiteturas leves e comparações entre técnicas de pré-processamento.",
-    "keywords": "redes neurais; imagens médicas; segmentação"
+    "title": "BITCOIN: OS DESAFIOS JURÍDICOS DA MOEDA VIRTUAL",
+    "authors": "Ana Carolina Pires GRECCA; Daiene Kelly GARCIA",
+    "affiliation": "Revista de Iniciação Científica e Extensão da Faculdade de Direito de Franca",
+    "abstract": "O presente artigo, após uma breve análise da história da moeda e dos aspectos da moeda virtual, tem como foco os desafios jurídicos da bitcoin, elucidando a atual conjuntura das inovações tecnológicas e a dificuldade do Direito em acompanhá-las para, posteriormente, analisar possíveis definições jurídicas da moeda virtual e a possiblidade de regulação da mesma. É importante ressaltar que o objetivo desta pesquisa não é sanar todas as incógnitas jurídicas sobre a bitcoin, e sim estudá-las e analisar como poderia se dar sua aplicabilidade no Direito Brasileiro, esperando contribuir para um assunto relevante ainda pouco estudado pela comunidade jurídica",
+    "keywords": "Bitcoin; Moeda virtual; Criptomoeda; Natureza jurídica da bitcoin; Regulação"
   },
   {
-    "title": "Processamento de Linguagem Natural para Notas Clínicas",
-    "authors": "Eduardo Lima",
-    "affiliation": "Universidade de Saúde Digital",
-    "abstract": "Explora métodos de PLN para extrair informações relevantes de notas clínicas, com foco em identificação de sintomas e eventos adversos.",
-    "keywords": "pln; notas clínicas; extração de informação"
+    "title": "Evolução Monetária: Um estudo sobre criptografia e a nova classe de ativos digitais",
+    "authors": "Débora Pereira de Mattos; Daiane Rodrigues dos Santos; Alberto Eduardo Besser Freitag; Osvaldo Quintella Jr; Fabrício da Costa Dias",
+    "affiliation": "Universidade Veiga de Almeida; UERJ; UCAM; CEFET/RJ",
+    "abstract": "As criptomoedas fortaleceram seus papeis como uma nova classe de ativos e se mostra cada vez mais importante no mercado financeiro. A importância desse estudo se dá uma vez que o Bitcoin e as Altcoins vêm sendo gradualmente afetado de forma positiva ou negativa na mídia, nos meios digitais, e até mesmo por parte dos Bancos Centrais mundiais. Este trabalho buscou apresentar a evolução da moeda até os dias atuais, conceituando os termos criptografia, blockchain e investimento, além disso, mostra a atuação das criptomoedas na economia atual. Adicionalmente o presente estudo buscou identificar como o crescimento da demanda por criptomoedas pode impactar o sistema financeiro e a economia globalizada. A metodologia utilizada foi um levantamento bibliográfico e documental sobre a evolução monetária. Conclui-se, com base na investigação teórica e bibliográfica que o mercado está crescendo, em comparação com moedas tradicionais, tem vantagens enormes.",
+    "keywords": "Blockchain; Criptomoedas; Economia"
   },
   {
-    "title": "Sistemas de Recomendação para Planos de Tratamento Personalizados",
-    "authors": "Fernanda Gomes; Hugo Ribeiro",
-    "affiliation": "Faculdade de Ciências da Computação",
-    "abstract": "Propõe um sistema de recomendação que integra histórico do paciente e literatura médica para sugerir planos de tratamento personalizados.",
-    "keywords": "recomendação; tratamento personalizado; histórico do paciente"
+    "title": "CRIPTOMOEDAS: UM ESTUDO BIBLIOMÉTRICO NA ÁREA DE NEGÓCIOS, GESTÃO E CONTABILIDADE",
+    "authors": "Roberta Pacheco Gomes; Lucas Silva de Amorim; Diego de Queiroz Machado",
+    "affiliation": "UFC - Universidade Federal do Ceará",
+    "abstract": "Criptomoeda é o nome genérico para moedas digitais descentralizadas, criadas em uma rede blockchain a partir de sistemas avançados de criptografia que protegem suas informações. As criptomoedas, que inicialmente pareciam ser apenas uma curiosidade tecnológica, atualmente indicam grande potencial de impactar significativamente na conduta futura dos negócios. Não obstante tal entusiasmo, as pesquisas em torno do tema apenas começaram a surgir, constituindo um tópico em consolidação e, em grande parte, inexplorado. Este estudo tem como objetivo analisar as pesquisas publicadas acerca do tema de criptomoedas na área de Negócios, Gestão e Contabilidade. Foi utilizada como base de dados bibliográfica a Scopus, sendo encontrados 453 artigos, analisados em termos de citação, autoria, redes de colaboração, periódicos, países e temas de pesquisa e referências. Observou-se que as pesquisas sobre a temática de criptomoedas estão em curva exponencial crescente de interesse nas áreas de Negócios, Gestão e Contabilidade. As discussões sugerem que os pesquisadores podem se aprofundar nas suas oportunidades de pesquisa examinando os impactos do advento das criptomoedas no contexto organizacional, bem como da sua tecnologia subjacente, o blockchain. Por fim, uma agenda de pesquisa futura para o tema de criptomoedas é sugerida quanto a tópicos emergentes.",
+    "keywords": "Criptomoedas; Bibliométrico; Análise de redes"
   },
   {
-    "title": "Análise de Séries Temporais para Monitoramento Remoto de Pacientes",
-    "authors": "Igor Santos",
-    "affiliation": "Centro de Pesquisa em Saúde"
-    ,"abstract": "Modelos de séries temporais são aplicados a sinais fisiológicos contínuos para detecção de anomalias e previsão de agravamento clínico.",
-    "keywords": "séries temporais; monitoramento remoto; anomalias"
+    "title": "CRIPTOMOEDAS E A DESESTATIZAÇÃO DO DINHEIRO: Uma análise acerca da evolução das moedas digitais",
+    "authors": "Aicha Júlia Serafim Ndaw",
+    "affiliation": "PUC - Pontifícia Universidade Católica do Rio de Janeiro",
+    "abstract": "O presente trabalho versa sobre a evolução das criptomoedas, bem como as possibilidades de extinção do monopólio estatal sobre a emissão monetária e, frente a isso, as ações que vêm sendo tomadas pelos Estados a fim de não perder sua posição no sistema econômico.",
+    "keywords": "Criptomoedas; Desestatização; Bitcoin; Regulamentação"
   },
   {
-    "title": "Uso de Aprendizado Profundo em Diagnóstico por Ultrassom",
-    "authors": "Juliana Pereira; Lucas Andrade",
-    "affiliation": "Hospital Universitário",
-    "abstract": "Avalia arquiteturas de aprendizado profundo para auxiliar diagnóstico em ultrassons, com ênfase em treinamento com poucos dados.",
-    "keywords": "ultrassom; aprendizado profundo; diagnóstico"
+    "title": "FRAUDES DIGITAIS: O USO DAS CRIPTOMOEDAS COMO FACILITADORA DO CRIME DE LAVAGEM DE DINHEIRO",
+    "authors": "RÔMULO LUTKE JAREK; AMANDA DA SILVA CAMARGO; SERGIO MURILO PETRI",
+    "affiliation": "UFSC - Universidade Federal de Santa Catarina",
+    "abstract": "Este artigo científico aborda a importância das criptomoedas na sociedade contemporânea e os riscos associados à lavagem de dinheiro. O estudo destaca o crescente interesse acadêmico pelo tema e a necessidade de regulamentação adequada para o uso dessas moedas digitais. São exploradas as características das criptomoedas, como descentralização, criptografia e anonimato, que podem facilitar a lavagem de dinheiro. O resultado e conclusão do artigo destacam a importância da implementação de medidas efetivas de prevenção e fiscalização para combater a lavagem de dinheiro envolvendo criptomoedas. Ressalta-se a necessidade de regulamentações abrangentes e atualizadas, juntamente coma conscientização e a educação sobre o assunto. Essas ações visam garantir a transparência, a segurança e a confiança no uso das criptomoedas, prevenindo crimes financeiros e protegendo os interesses de todas as partes envolvidas.",
+    "keywords": "Criptomoedas; lavagem de dinheiro; regulamentação; fiscalização; bitcoins; crimes econômicos; mercado financeiro"
   },
   {
-    "title": "Privacidade e Segurança em Dados de Saúde para Modelos de IA",
-    "authors": "Marcos Almeida",
-    "affiliation": "Instituto de Segurança de Dados",
-    "abstract": "Discute técnicas de preservação de privacidade, como diferencial privacy e federated learning, aplicadas a dados sensíveis de saúde.",
-    "keywords": "privacidade; segurança; federated learning"
+    "title": "MOEDAS CRIPTOGRAFADAS: MEIO PARALELO A PAGAMENTOS TRADICIONAIS NA ERA DIGITAL",
+    "authors": "Reinaldo Da Silva Sampaio; Maria Lúcia Espinar",
+    "affiliation": "Universidade de Ribeirão Preto – UNAERP Campus Guarujá",
+    "abstract": "O processo de fluxo de trocas de bens e serviços é oriundo de instrumentos e práticas que surgiram a centenas de anos e postergam durante toda a história da humanidade. Contudo, o avanço tecnológico permitiu que algumas práticas utilizadas no passado como trocas de alimentos e objetos para pagamentos por algum produto ou serviço fossem diminuídas, dando lugar ao mundo virtual, porém, preservando o valor, que é atribuído pela sociedade, de um novo instrumento. O Objetivo Geral deste trabalho de pesquisa de Conclusão de Curso é compreender como as moedas criptografadas podem interferir diretamente na economia nacional através de parâmetros de regulamentação, fiscalização e incentivo do Estado, na era digital. A metodologia utilizada para a elaboração desta pesquisa é qualitativa com análise de artigos e publicações acerca da natureza da deflação e do futuro previsto por alguns economistas para uma melhor explicação teórica do processo de valoração da bitcoin. A conclusão deste trabalho salienta que é inviável limitarmos os fenômenos oriundos de uma nova era como é o caso da criptomoedas e, que, através da regulação do Estado, possa de fato reconhecer esse instrumento como um meio paralelo de pagamentos tradicionais.",
+    "keywords": "Criptomoedas; Pagamentos; Regulação; Estado"
   },
   {
-    "title": "Transfer Learning para Classificação de Patologias Raras",
-    "authors": "Natália Barbosa; Otávio Nunes",
-    "affiliation": "Laboratório de Visão Computacional",
-    "abstract": "Testa estratégias de transfer learning para melhorar detecção de patologias raras com poucos exemplos disponíveis.",
-    "keywords": "transfer learning; patologias raras; classificação"
+    "title": "Origens da Blockchain: relato das tecnologias subjacentes às criptomoedas",
+    "authors": "Ronaldo Borges do Val; Luis Borges Gouveia",
+    "affiliation": "Brazilian Applied Science Review, Curitiba",
+    "abstract": "O processo evolutivo da tecnologia Blockchain, tem sua origem a arquitetura elementos referenciados na Teoria de Sistemas Distribuídos e a integração diferentes tecnologias, incorporando características como a independência e simultaneidade de seus componentes, que coordenam ações de forma autônoma sem a presença de um elemento central, acrescentado no encapsulamento do software, sofisticados algoritmos matemáticos que definem as regras do negócio e a segurança dos dados, em contraposto aos sistemas tradicionais de acesso a um elemento central, suscetíveis a falhas, com controle limitado ou inexistente sobre os dados armazenados dos usuários, que possibilitam riscos de alterações ou exclusões de dados, sem que se tenha rastreabilidade garantida. Dentre as tecnologias incorporadas citamos as Tecnologias de Registros Distribuídos, Estrutura de blocos, Criptografia de chaves assimétricas, função Hash, Assinatura Digital, Árvore de Merkle, Infraestrutura de Chaves Públicas, Escalabilidade, Mecanismos de Consensos, Contratos Inteligentes, entre outras. A integração dessas tecnologias subsidiaram Nakamoto(2008) a criar a criptomoeda Bitcoin, o mais importante ecossistema de inovação baseado na Blockchain, que visava democratizar a moeda após a crise financeira de 2008, que desde então tem influenciado o surgimento de diferentes aplicações e inúmeros casos de uso",
+    "keywords": "tecnologias da informação; Blockchain; origens do Blockchain"
   },
   {
-    "title": "Avaliação de Viés em Modelos de Saúde Baseados em Dados",
-    "authors": "Paula Ferreira",
-    "affiliation": "Departamento de Bioética",
-    "abstract": "Analisa fontes de viés em bases de dados médicas e propõe métricas e métodos de correção para modelos preditivos.",
-    "keywords": "viés; ética; modelos preditivos"
+    "title": "Reflexões associadas às Criptomoedas: definições e possíveis contabilizações",
+    "authors": "Matheus Ribeiro de Lima; Christianne Calado Vieira de Melo Lopes",
+    "affiliation": "Universidade Federal de Pernambuco",
+    "abstract": "Dado o crescimento e a especulação sobre as criptomoedas, esse assunto já ganhou o mundo e ainda desperta debates dentro da contabilidade: será um intangível ou um investimento ou talvez um equivalente de caixa? Dada às características essenciais de uma moeda virtual, o objetivo geral deste estudo é apresentar reflexões associadas quanto às possibilidades de reconhecimento da criptomoeda como um ativo financeiro numa empresa. Lastreada por uma abordagem predominantemente qualitativa, a pesquisa utilizou-se da pesquisa bibliográfica e documental e com os dados coletados foi aplicada a análise de conteúdo, de acordo com Bandim (2006). As conclusões do estudo indicam que há uma semelhança no tratamento de moedas estrangeiras e a criptomoeda, logo é considerado apropriado seu reconhecimento como equivalente de caixa.",
+    "keywords": "Critpomoeda; Contabilidade; Essência"
   },
   {
-    "title": "Modelos Preditivos para Gestão de Leitos Hospitalares",
-    "authors": "Rafael Oliveira; Sofia Martins",
-    "affiliation": "Escola de Administração em Saúde",
-    "abstract": "Desenvolve modelos preditivos de ocupação de leitos para otimização de recursos hospitalares e redução de tempos de espera.",
-    "keywords": "gestão; leitos; predição"
+    "title": "BITCOIN: HÁ NECESSIDADE DE SE REGULAMENTAR?",
+    "authors": "Jean Márcio FRANKE; Thyago Alexander de Paiva MAGALHÃES",
+    "affiliation": "REVISTA TECHFAG MAGAZINE",
+    "abstract": "O bitcoin surge como um facilitador de troca financeira, quebrando os paradigmas existentes atualmente. É uma moeda virtual desenvolvida para programação que faz o processamento do código e algoritmo que compõem o bitcoin, sendo assim, os próprios programadores são recompensados com pagamento dessa moeda virtual pelo esforço prestado. O conceito de criptomoeda é que em sua criptografia é possível a utilização de duas chaves, sendo que a chave pública é o endereço que serve como identificação do remetente e destinatário para os pagamentos, e a chave privada é usada para autorizar pagamentos. Nos dias de hoje, mesmo com todo avanço da moeda criptografada, ainda não existe uma instituição ou uma regulamentação específica, ou seja, não existe um banco, como o Banco Central, que regule as moedas digitais. Por serem as decisões coletivas, este sistema é interessante, entretanto, não ter uma regulamentação apresenta riscos. No presente estudo foram feitos levantamentos utilizando-se as pesquisas exploratória, bibliográfica e descritiva através de livros, artigos, sites e revistas. Conclui-se que no Brasil não foi criada ainda uma legislação em relação a esse tipo de moeda. Por não ser uma moeda de fácil utilização, faz com que a segurança fique duvidosa, podendo provocar insegurança no mercado.",
+    "keywords": "Bitcoin; Criptomoeda; Moeda digital"
   },
   {
-    "title": "Detecção de Doenças Respiratórias por Análise de Áudio",
-    "authors": "Tiago Carvalho",
-    "affiliation": "Universidade de Engenharia Biomédica",
-    "abstract": "Investiga o uso de sinais de áudio (tosse, respiração) para detecção automatizada de doenças respiratórias utilizando redes neurais.",
-    "keywords": "áudio; doenças respiratórias; classificação"
+    "title": "A regulamentação das Criptomoedas e seus Efeitos",
+    "authors": "Erymar Monteconrado Junior",
+    "affiliation": "Revista Ibero- Americana de Humanidades, Ciências e Educação- REASE",
+    "abstract": "O ciberespaço, por sua vez, desmaterializa-se, unindo a vontade de todas as pessoas – naturais e jurídicas – no mesmo espaço de tempo, sendo juridicamente impossível que um país o faça sem violar a soberania de outro reino descentralizado que facilita a circulação de criptomoedas. Este trabalho visa abordar a aplicação da regulação das criptomoedas e o seu impacto a nível nacional, com dimensão internacional. Portanto, a pesquisa é realizada de forma bibliográfica e qualitativa, utilizando textos nacionais e estrangeiros para pesquisa, além da relação entre o objeto de pesquisa e o sujeito. O objetivo é usar a regulação como solução para garantir a segurança jurídica dos usuários de criptomoedas e da sociedade como um todo. Quanto ao método, é considerado qualitativo e quantitativo, pois é realizado por meio da análise do conteúdo das teorias publicadas existentes, da busca de explicações para o problema e da análise de dados estatísticos de contextos sociais. Quanto às técnicas utilizadas, foram considerados tanto o documentário direto quanto o indireto, pois foram utilizadas fontes secundárias de acordo com as obras listadas nas referências.",
+    "keywords": "Cryptocurrencies; Regulation; Technology"
   },
   {
-    "title": "Avaliação Automatizada de Exames de Papiloscopía",
-    "authors": "Úrsula Pinto; Vitor Lopes",
-    "affiliation": "Centro de Ciências Forenses",
-    "abstract": "Propõe um pipeline para análise automática de imagens de papiloscopia e identificação de padrões relevantes.",
-    "keywords": "imagem; papiloscopia; análise automatizada"
+    "title": "CRIPTOMOEDAS: UM ESTUDO SOBRE A UTILIZAÇÃO DO BITCOIN EM TRANSAÇÕES COMERCIAIS",
+    "authors": "Thor Elesbão Biscaino; Wellington Furtado Santos; Ronaldo Bernardo Junior",
+    "affiliation": "Revista Contribuições a la Economía",
+    "abstract": "Transações comerciais eletrônicas realizadas por meio de moedas virtuais denominadas criptomoedas empregam técnicas de criptografia como forma de garantia da seguridade além de algoritmos para sua valorização. Dentre as criptomoedas destaca-se o Bitcoin (BTC), que vem sendo massivamente utilizado, é mais antiga e não possui de uma autoridade central reguladora, cuja troca monetária ocorre por meio de um livro de registros denominado de blockchain. Com o aumento do uso do BTC também há crescente curiosidade sobre a utilização de criptomoedas em transações comerciais, e se estas consistem em alternativa confiável em comparação aos demais meios de pagamentos tradicionais. A partir do exposto, o presente estudo tem como objetivo analisar a utilização da criptomoeda Bitcoin em transações comerciais. Para tanto, investiga se o BTC possui características essenciais para ser aceito como meio de pagamento em transações financeiras; adicionalmente, busca-se verificar se as criptomoedas consistem em meios seguros para utilização pelos agentes do mercado. Para este estudo foi realizada uma pesquisa bibliográfica com emprego de análise exploratória. Como resultados, constatou-se que BTC é um ativo financeiro porque possui a capacidade de armazenamento, permitindo cálculos sobre o seu valor e pagamentos. Destaca-se que a movimentação de BTC demanda cuidados específicos nas transações, dado que o usuário não possui segurança durante os processos especulativos porque a volatilidade ainda é uma grande questão a ser considerada. Verificou-se a existência de elevada concentração das criptomoedas em uma parcela reduzida de pessoas, e verificou-se também que especificamente no Brasil existe um esforço dos órgãos governamentais para regulamentação do fluxo das criptomoedas, o que é limitado pelo reduzido conhecimento e pelo aspecto tecnológico quando em casos ilícitos ocorrem quebras de criptografia",
+    "keywords": "Criptomoeda; Meios de Pagamento; Sistema Financeiro"
   },
   {
-    "title": "Uso de IoT para Coleta de Dados em Estudos Clínicos",
-    "authors": "Wagner Dias",
-    "affiliation": "Laboratório de Sistemas Embarcados",
-    "abstract": "Apresenta arquitetura baseada em IoT para captação contínua de sinais em estudos clínicos e desafios de sincronização e qualidade de dados.",
-    "keywords": "iot; estudos clínicos; qualidade de dados"
+    "title": "UMA PESQUISA BIBLIOGRÁFICA ACERCA DE CONCEITOS, OPINIÕES E CENÁRIOS PARA AS CRIPTOMOEDAS",
+    "authors": "Adriano José Siqueira da Silva; Maria Carolina Castro Oliveira; Itamar Pereira Rezende",
+    "affiliation": "Revista Gestão em Foco - Edição nº 10 / Faculdade de São Lourenço",
+    "abstract": "A realidade virtual provida pelos sistemas informatizados tem trazido profundas transformações sociais, culturais, comportamentais, econômicas, etc. A criatividade em diversas áreas científicas e culturais tem crescido com apoio desses sistemas e recentemente temos visto o surgimento de moedas virtuais (criptomoedas) e torna-se necessário estudar suas definições, seus desafios e desenvolvimentos recentes no cotidiano econômico e financeiro mundial. Obviamente, por ser um assunto complexo e vasto, este artigo tem como objetivo resumir esses conceitos, opiniões e cenários de forma a ampliar o conhecimento sem a pretensão de tentar abranger sua totalidade. Ressalta-se também que este artigo apenas menciona algumas questões tecnológicas e científicas acerca de temas exclusivos de hardware e software inerentes às criptomoedas, sem intenção alguma de abordar as suas inerentes complexidades matemáticas e de programação. Portanto o objetivo desta pesquisa foca-se em questões principais de conhecimento mínimos necessários a investidores, pesquisadores e ao público interessado em Gestão. Com esse objetivo pesquisou-se publicações acadêmicas e também publicações de imprensa relevantes para o tema.",
+    "keywords": "Criptomoedas; Bitcoin; Ethereum; moeda; mercado financeiro; economia"
   },
   {
-    "title": "Análise de Texto de Relatórios Radiológicos com PLN",
-    "authors": "Ximena Rocha; Yuri Carvalho",
-    "affiliation": "Instituto de Radiologia",
-    "abstract": "Aplica técnicas de PLN para sumarização e extração de conceitos-chave de relatórios radiológicos, facilitando triagem.",
-    "keywords": "pln; radiologia; sumarização"
+    "title": "CRIPTOMOEDAS: AS CRIPTOMOEDAS/MOEDAS DIGITAIS SE TORNARÃO AS MOEDAS DO FUTURO?",
+    "authors": "ANA PAULA MELO SANTOS; PEDRO HENRIQUE PEREIRA DE SOUZA; TONNY ROBERT MARTINS DA COSTA",
+    "affiliation": "Universidade São Judas Tadeu",
+    "abstract": "Com o decorrer dos anos houve uma ascensão no assunto das criptomoedas, desde a fundação do Bitcoin em 2008, pois seu progresso e sistema de transações chamado Blockchain, fez com que houvesse mais confiança da população no mercado de criptomoedas e abordando importantes assuntos como a descentralização. Por outro lado, a moeda digital simboliza a transformação do dinheiro físico para as contas bancárias e cartões de crédito, convertendo o dinheiro físico para o dinheiro digital. Contudo, cada uma tem sua função, uma serve como meio de troca e a outra como investimento.",
+    "keywords": "Moedas; criptomoedas; digitais; blockchain; pagamentos"
   },
   {
-    "title": "Sistemas de Apoio à Decisão Clínica com Explicabilidade",
-    "authors": "Zélia Ramos",
-    "affiliation": "Faculdade de Medicina",
-    "abstract": "Desenvolve mecanismos para aumentar a explicabilidade de modelos de suporte à decisão clínica, visando adoção pelos profissionais.",
-    "keywords": "explicabilidade; decisão clínica; IA"
+    "title": "BlockChain como alternativa para segurança e privacidade em dispositivos IoT",
+    "authors": "Elijunior Maciel da Silva",
+    "affiliation": "UNIVERSIDADE FEDERAL DO MARANHÃO",
+    "abstract": "A Internet das Coisas (IoT) refere-se a uma revolução tecnológica que tem como objetivo conectar os itens usados do dia a dia à internet. Cada vez mais surgem eletrodomésticos, meios de transporte e até mesmo tênis, roupas e maçanetas conectadas à Internet e a outros dispositivos, como computadores e smartphones. No entanto, a falta de medidas de segurança torna a IoT vulnerável às ameaças, à privacidade e à segurança. Com sua \"segurança por projeto\", Blockchain pode ajudar no tratamento dos principais requisitos de segurança na IoT. Características do BlockChain, como imutabilidade, transparência, auditabilidade, a criptografia de dados e a resiliência operacional podem ajudar a resolver a maioria das deficiências arquitetônicas da IoT. Este trabalho de conclusão de curso de graduação apresenta um estudo aprofundado sobre as características de redes Blockchain e IoT e sua integração um com o outro. E por fim, serão demonstrados alguns trabalhos que usaram esta integração para prover maior segurança de dados",
+    "keywords": "BlockChain; IoT; Segurança; Privacidade"
   },
   {
-    "title": "Classificação de Lesões Dermatológicas com Visão Computacional",
-    "authors": "André Costa",
-    "affiliation": "Clínica Dermatológica Experimental",
-    "abstract": "Testa abordagens de visão computacional para classificação de imagens de pele, focando em generalização para diferentes tons de pele.",
-    "keywords": "dermatologia; visão computacional; classificação"
+    "title": "BITCOIN: ESTUDO SOBRE CONHECIMENTO E PERCEPÇÃO DA MOEDA VIRTUAL DOS ALUNOS DO CAMPUS VACARIA-CAMVA DA UNIVERSIDADE DE CAXIAS DO SUL",
+    "authors": "Nádia de Almeida Dall’Agnol; Sergio Cavagnoli Guth",
+    "affiliation": "Universidade de Caxias do Sul - UCS",
+    "abstract": "Bitcoin é uma moeda digital, de código aberto, que não depende de uma autoridade central, o bitcoin é uma rede de sistema de pagamento global totalmente descentralizado. Bitcoin funciona através de uma rede chamada peer-to-peer (de ponto a ponto). Este estudo tem por objetivo analisar o conhecimento da volatilidade da moeda e a percepção do Bitcoin, tais como entendimento do funcionamento da criptomoeda Bitcoin, no contesto de compra, valorização, riscos, venda, bem como as métricas de vantagens e desvantagens de se ter este tipo de moeda, os conceitos básicos do Bitcoin. A metodologia utilizada quanto aos objetivos se caracteriza como exploratória, quanto a natureza aplicada, sobre os procedimentos bibliográfica e pesquisa com survey, de abordagem quantitativa. A coleta de dados foi efetuada através de livros, sites e questionário aplicado aos alunos concluintes e formados do Campus da Universidade, dos quais trazem esclarecimentos do tema. Diante dos resultados obtidos, concluiu-se que há conhecimento e percepção positiva do Bitcoin, mas poucos investidores, fácil funcionamento, muitas vantagens, tem tudo para ser a moeda do futuro, existe a recomendação no investimento de risco, sendo um tema complexo onde sempre há o que estudar, quando se cresce ao passar dos dias, estar preparado para esse avanço se torna viável.",
+    "keywords": "Volatilidade; Bitcoin; Conhecimento; Vantagens"
   },
   {
-    "title": "Detecção de Fraudes em Sistemas de Saúde Utilizando Anomalias",
-    "authors": "Barbara Lima",
-    "affiliation": "Escritório de Auditoria",
-    "abstract": "Propõe métodos baseados em detecção de anomalias para identificar padrões de fraude em faturamento hospitalar.",
-    "keywords": "fraude; anomalias; auditoria"
+    "title": "INTRODUÇÃO AO ESTUDO DO BITCOIN E UMA ANÁLISE EMPÍRICA DAS TENTATIVAS DE REGULAÇÃO",
+    "authors": "Caio Vinicius de Souza Santana; Davi Bispo dos Santos; Paulo Rogério dos Santos",
+    "affiliation": "Bitcoin, Regulamentação, Moeda virtual",
+    "abstract": "O debate sobre as possibilidades de regulação do bitcoin ganharam notoriedade quando em maio de 2017 hackers roubaram um filme de estúdio da The Walt Disney Company e exigiram resgate em bitcoins para não divulgar o longametragem na internet. Com a crescente polêmica em torno deste novo marco da revolução tecnologica, o presente artigo tem como objetivo trazer uma reflexão sobre o advento do dinheiro digital, tendo como ponto central o bitcoin, seus impactos econômicos e o modo como diferentes países estão lidando com as implicações resultantes de experiências regulatórias distintas.",
+    "keywords": "Bitcoin; Regulamentação; Moeda virtual"
   },
   {
-    "title": "Otimização de Protocolos de Reabilitação com Aprendizado por Reforço",
-    "authors": "Claudio Nascimento",
-    "affiliation": "Centro de Reabilitação",
-    "abstract": "Explora aprendizagem por reforço para sugerir protocolos de reabilitação adaptativos com base em evolução do paciente.",
-    "keywords": "reabilitação; reforço; otimização"
+    "title": "Sistemas eletrônicos de votação baseados na tecnologia blockchain",
+    "authors": "Filipe Bergara Cesar",
+    "affiliation": "Universidade Católica de Petrópolis",
+    "abstract": "Sistemas criptográficos de votação ou sistemas de votação sobre blockchain são aderentes aos conceitos de sistema E2E (end-to-end verifiable) e representam, possivelmente, uma mudança no paradigma de construção de sistemas de votação eletrônica. Habilitam a verificação extensiva das transações (votos) e conferem alto nível de transparência e de integridade às eleições, visto que blockchains são estruturas bastante resistentes a adulterações. Este trabalho analisa representantes desta nova classe de sistemas e verifica o nível de robustez e a adequação para o emprego em grandes casos de uso, considerando os principais aspectos de segurança da informação envolvidos",
+    "keywords": "Votação eletrônica; Blockchain; E2E"
   },
   {
-    "title": "Benchmark de Modelos Médicos em Conjuntos de Dados Sintéticos",
-    "authors": "Daniela Pinto",
-    "affiliation": "Laboratório de Dados Sintéticos",
-    "abstract": "Cria conjuntos de dados sintéticos realistas para avaliar robustez e generalização de modelos médicos em cenários controlados.",
-    "keywords": "dados sintéticos; benchmark; robustez"
-  }
-
-  ,{
-    "title": "Avaliação de Interoperabilidade entre Sistemas de Saúde",
-    "authors": "Eduarda Silva; Felipe Moraes",
-    "affiliation": "Centro de Estudos em Sistemas de Saúde",
-    "abstract": "Analisa padrões e protocolos para interoperabilidade clínica, propondo métricas para avaliar compatibilidade entre sistemas hospitalares.",
-    "keywords": "interoperabilidade; sistemas de saúde; padrões"
+    "title": "PERCEPÇÃO DE ACADÊMICOS DE CIÊNCIAS SOCIAIS APLICADAS QUANTO AO RECONHECIMENTO DE CRIPTOMOEDAS NAS DEMONSTRAÇÕES FINANCEIRAS",
+    "authors": "Rayani Kethelyn Portello Santos; Deisy Cristina Corrêa Igarashi; Wagner Igarashi; Luís Felipe Bertucci Lima",
+    "affiliation": "Universidade Estadual de Maringá",
+    "abstract": "Desde a primeira menção a criptomoeda até hoje tem-se observado aumento do número de investidores neste tipo de transação financeira, bem como esforços governamentais no sentido de regulamentar este tipo de transação. Acompanhando tais esforços esta pesquisa visa analisar a percepção de acadêmicos de ciências sociais aplicadas quanto ao reconhecimento de criptomoedas junto aos relatórios financeiros de empresas. Esta pesquisa tem caráter qualitativo, exploratório e descritivo e se utiliza de questionários para coleta de dados. A pesquisa se desenvolve junto a acadêmicos de 3º e o 4º que estudam em cursos da área de ciências sociais aplicadas, se limitando aos cursos de administração, ciências contábeis e ciências econômicas de uma universidade estadual do estado do Paraná. As respostas foram analisadas e tabuladas via planilha eletrônica. Os resultados da pesquisa indicam que 95% dos respondentes ouviram falar sobre criptomoedas, 91% reconhecem sua classificação como um ativo organizacional e 75% estão cientes da obrigatoriedade de declarar tal investimento no IRPF. Quanto a classificação de criptomoedas como ativo intangível, instrumento financeiro e caixa e equivalente de caixa, observou-se que 48%, 24% e 39% dos respondentes, respectivamente, adotam práticas adequadas, alinhadas com as recomendações teóricas para cada uma das classificações. Portanto a esta pesquisa evidencia que menos de 50% dos respondentes têm conhecimento acerca de práticas específicas sobre o reconhecimento de criptomoedas junto aos relatórios financeiros de empresas.",
+    "keywords": "Criptomoedas; Percepção de acadêmicos; Reconhecimento nas demonstrações financeiras"
+  },
+  {
+    "title": "DESENVOLVIMENTO DA TÉCNICA PRIVATE INFORMATION RETRIEVAL (PIR2LWE) PARA GARANTIR A PRIVACIDADE DE CARTEIRAS LEVES EM UM AMBIENTE DE BLOCKCHAIN",
+    "authors": "FELIPE DE LIMA E LIMA",
+    "affiliation": "EXÉRCITO BRASILEIRO DEPARTAMENTO DE CIÊNCIA E TECNOLOGIA",
+    "abstract": "O Bitcoin é a maior criptomoeda em utilização no planeta. Muitos o utilizam a partir de seus dispositivos móveis graças ao avanço da tecnologia. Esses usuários estão vulneráveis pois dependem da utilização do protocolo SVP com Bloom Filters, uma melhoria integrada ao código no BIP 0037. Esse trabalho mostra que muitos autores analisaram e propuseram a substituição do Bloom Filters com a utilização de esquemas PIRs. Entretanto, nenhum desses esquemas é prático devido as suas limitações. Como proposta de ser um novo BIP para o Bitcoin, esse trabalho apresenta um esquema inovador, chamado PIR2LWE. Ele utiliza o criptossistema pós-quântico RLWE com PIR para ser um substituo dos Bloom Filters, visando ser prático e eliminando as limitações de outros esquemas criados. Esse novo esquema foi testado pela criação de uma criptomoeda chamada ImeCoin que contém ambas as soluções. Os cenários de experimento foram executados em duas redes criadas: MainNet e TestNet. Os resultados mostram que a privacidade do usuário leve foi mantida com a cifragem RLWE, mas houve uma expansão significativa da mensagem, mesmo com o uso da multiplicação homomórfica para tentar reduzir o tamanho dos dados",
+    "keywords": "Criptografia; Blockchain; RLWE; PIR; Bitcoin"
   }
 ]

@@ -7,10 +7,19 @@ from typing import List
 
 
 def load_stopwords(path: str) -> set:
-    """Carrega stopwords de um arquivo (uma por linha)."""
-    with open(path, 'r', encoding='utf-8') as f:
-        words = {line.strip().lower() for line in f if line.strip()}
-    return words
+    """Carrega stopwords do NLTK (pt), com fallback para arquivo local."""
+    try:
+        from nltk.corpus import stopwords
+        try:
+            words = stopwords.words('portuguese')  
+        except LookupError:
+            import nltk
+            nltk.download('stopwords', quiet=True)
+            words = stopwords.words('portuguese')
+        return {w.lower() for w in words}
+    except Exception:
+        with open(path, 'r', encoding='utf-8') as f:
+            return {line.strip().lower() for line in f if line.strip()}
 
 
 def tokenize(text: str) -> List[str]:
