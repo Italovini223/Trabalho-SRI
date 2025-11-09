@@ -1,0 +1,143 @@
+[
+  {
+    "title": "Aplicações de Aprendizado de Máquina na Detecção Precoce de Doenças Cardíacas",
+    "authors": "Ana Silva; Bruno Costa",
+    "affiliation": "Universidade Federal de Exemplo",
+    "abstract": "Este trabalho propõe um modelo de aprendizado de máquina para detectar sinais precoces de doenças cardíacas a partir de sinais vitais e exames de imagem. Resultados mostram precisão promissora em coortes simuladas.",
+    "keywords": "aprendizado de máquina; doenças cardíacas; detecção precoce"
+  },
+  {
+    "title": "Redes Neurais Convolucionais para Análise de Imagens Médicas",
+    "authors": "Carla Mendes; Diego Rocha",
+    "affiliation": "Instituto de Tecnologia Médica",
+    "abstract": "As redes neurais convolucionais são utilizadas para segmentação e classificação de imagens médicas. O artigo apresenta arquiteturas leves e comparações entre técnicas de pré-processamento.",
+    "keywords": "redes neurais; imagens médicas; segmentação"
+  },
+  {
+    "title": "Processamento de Linguagem Natural para Notas Clínicas",
+    "authors": "Eduardo Lima",
+    "affiliation": "Universidade de Saúde Digital",
+    "abstract": "Explora métodos de PLN para extrair informações relevantes de notas clínicas, com foco em identificação de sintomas e eventos adversos.",
+    "keywords": "pln; notas clínicas; extração de informação"
+  },
+  {
+    "title": "Sistemas de Recomendação para Planos de Tratamento Personalizados",
+    "authors": "Fernanda Gomes; Hugo Ribeiro",
+    "affiliation": "Faculdade de Ciências da Computação",
+    "abstract": "Propõe um sistema de recomendação que integra histórico do paciente e literatura médica para sugerir planos de tratamento personalizados.",
+    "keywords": "recomendação; tratamento personalizado; histórico do paciente"
+  },
+  {
+    "title": "Análise de Séries Temporais para Monitoramento Remoto de Pacientes",
+    "authors": "Igor Santos",
+    "affiliation": "Centro de Pesquisa em Saúde"
+    ,"abstract": "Modelos de séries temporais são aplicados a sinais fisiológicos contínuos para detecção de anomalias e previsão de agravamento clínico.",
+    "keywords": "séries temporais; monitoramento remoto; anomalias"
+  },
+  {
+    "title": "Uso de Aprendizado Profundo em Diagnóstico por Ultrassom",
+    "authors": "Juliana Pereira; Lucas Andrade",
+    "affiliation": "Hospital Universitário",
+    "abstract": "Avalia arquiteturas de aprendizado profundo para auxiliar diagnóstico em ultrassons, com ênfase em treinamento com poucos dados.",
+    "keywords": "ultrassom; aprendizado profundo; diagnóstico"
+  },
+  {
+    "title": "Privacidade e Segurança em Dados de Saúde para Modelos de IA",
+    "authors": "Marcos Almeida",
+    "affiliation": "Instituto de Segurança de Dados",
+    "abstract": "Discute técnicas de preservação de privacidade, como diferencial privacy e federated learning, aplicadas a dados sensíveis de saúde.",
+    "keywords": "privacidade; segurança; federated learning"
+  },
+  {
+    "title": "Transfer Learning para Classificação de Patologias Raras",
+    "authors": "Natália Barbosa; Otávio Nunes",
+    "affiliation": "Laboratório de Visão Computacional",
+    "abstract": "Testa estratégias de transfer learning para melhorar detecção de patologias raras com poucos exemplos disponíveis.",
+    "keywords": "transfer learning; patologias raras; classificação"
+  },
+  {
+    "title": "Avaliação de Viés em Modelos de Saúde Baseados em Dados",
+    "authors": "Paula Ferreira",
+    "affiliation": "Departamento de Bioética",
+    "abstract": "Analisa fontes de viés em bases de dados médicas e propõe métricas e métodos de correção para modelos preditivos.",
+    "keywords": "viés; ética; modelos preditivos"
+  },
+  {
+    "title": "Modelos Preditivos para Gestão de Leitos Hospitalares",
+    "authors": "Rafael Oliveira; Sofia Martins",
+    "affiliation": "Escola de Administração em Saúde",
+    "abstract": "Desenvolve modelos preditivos de ocupação de leitos para otimização de recursos hospitalares e redução de tempos de espera.",
+    "keywords": "gestão; leitos; predição"
+  },
+  {
+    "title": "Detecção de Doenças Respiratórias por Análise de Áudio",
+    "authors": "Tiago Carvalho",
+    "affiliation": "Universidade de Engenharia Biomédica",
+    "abstract": "Investiga o uso de sinais de áudio (tosse, respiração) para detecção automatizada de doenças respiratórias utilizando redes neurais.",
+    "keywords": "áudio; doenças respiratórias; classificação"
+  },
+  {
+    "title": "Avaliação Automatizada de Exames de Papiloscopía",
+    "authors": "Úrsula Pinto; Vitor Lopes",
+    "affiliation": "Centro de Ciências Forenses",
+    "abstract": "Propõe um pipeline para análise automática de imagens de papiloscopia e identificação de padrões relevantes.",
+    "keywords": "imagem; papiloscopia; análise automatizada"
+  },
+  {
+    "title": "Uso de IoT para Coleta de Dados em Estudos Clínicos",
+    "authors": "Wagner Dias",
+    "affiliation": "Laboratório de Sistemas Embarcados",
+    "abstract": "Apresenta arquitetura baseada em IoT para captação contínua de sinais em estudos clínicos e desafios de sincronização e qualidade de dados.",
+    "keywords": "iot; estudos clínicos; qualidade de dados"
+  },
+  {
+    "title": "Análise de Texto de Relatórios Radiológicos com PLN",
+    "authors": "Ximena Rocha; Yuri Carvalho",
+    "affiliation": "Instituto de Radiologia",
+    "abstract": "Aplica técnicas de PLN para sumarização e extração de conceitos-chave de relatórios radiológicos, facilitando triagem.",
+    "keywords": "pln; radiologia; sumarização"
+  },
+  {
+    "title": "Sistemas de Apoio à Decisão Clínica com Explicabilidade",
+    "authors": "Zélia Ramos",
+    "affiliation": "Faculdade de Medicina",
+    "abstract": "Desenvolve mecanismos para aumentar a explicabilidade de modelos de suporte à decisão clínica, visando adoção pelos profissionais.",
+    "keywords": "explicabilidade; decisão clínica; IA"
+  },
+  {
+    "title": "Classificação de Lesões Dermatológicas com Visão Computacional",
+    "authors": "André Costa",
+    "affiliation": "Clínica Dermatológica Experimental",
+    "abstract": "Testa abordagens de visão computacional para classificação de imagens de pele, focando em generalização para diferentes tons de pele.",
+    "keywords": "dermatologia; visão computacional; classificação"
+  },
+  {
+    "title": "Detecção de Fraudes em Sistemas de Saúde Utilizando Anomalias",
+    "authors": "Barbara Lima",
+    "affiliation": "Escritório de Auditoria",
+    "abstract": "Propõe métodos baseados em detecção de anomalias para identificar padrões de fraude em faturamento hospitalar.",
+    "keywords": "fraude; anomalias; auditoria"
+  },
+  {
+    "title": "Otimização de Protocolos de Reabilitação com Aprendizado por Reforço",
+    "authors": "Claudio Nascimento",
+    "affiliation": "Centro de Reabilitação",
+    "abstract": "Explora aprendizagem por reforço para sugerir protocolos de reabilitação adaptativos com base em evolução do paciente.",
+    "keywords": "reabilitação; reforço; otimização"
+  },
+  {
+    "title": "Benchmark de Modelos Médicos em Conjuntos de Dados Sintéticos",
+    "authors": "Daniela Pinto",
+    "affiliation": "Laboratório de Dados Sintéticos",
+    "abstract": "Cria conjuntos de dados sintéticos realistas para avaliar robustez e generalização de modelos médicos em cenários controlados.",
+    "keywords": "dados sintéticos; benchmark; robustez"
+  }
+
+  ,{
+    "title": "Avaliação de Interoperabilidade entre Sistemas de Saúde",
+    "authors": "Eduarda Silva; Felipe Moraes",
+    "affiliation": "Centro de Estudos em Sistemas de Saúde",
+    "abstract": "Analisa padrões e protocolos para interoperabilidade clínica, propondo métricas para avaliar compatibilidade entre sistemas hospitalares.",
+    "keywords": "interoperabilidade; sistemas de saúde; padrões"
+  }
+]

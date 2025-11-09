@@ -1,0 +1,3 @@
+# Requisitos mínimos
+# Apenas bibliotecas da stdlib são necessárias (Python 3). Se quiser usar ambientes virtuais:
+# python -m venv .venv; .\.venv\Scripts\Activate.ps1; pip install -r requirements.txt

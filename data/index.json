@@ -1,0 +1,1077 @@
+{
+  "terms": {
+    "este": 1,
+    "trabalho": 1,
+    "propõe": 5,
+    "modelo": 1,
+    "aprendizado": 2,
+    "máquina": 1,
+    "detectar": 1,
+    "sinais": 5,
+    "precoces": 1,
+    "doenças": 2,
+    "cardíacas": 1,
+    "partir": 1,
+    "vitais": 1,
+    "exames": 1,
+    "imagem": 1,
+    "resultados": 1,
+    "mostram": 1,
+    "precisão": 1,
+    "promissora": 1,
+    "coortes": 1,
+    "simuladas": 1,
+    "redes": 2,
+    "neurais": 2,
+    "convolucionais": 1,
+    "são": 2,
+    "utilizadas": 1,
+    "segmentação": 1,
+    "classificação": 2,
+    "imagens": 3,
+    "médicas": 2,
+    "artigo": 1,
+    "apresenta": 2,
+    "arquiteturas": 2,
+    "leves": 1,
+    "comparações": 1,
+    "técnicas": 3,
+    "pré-processamento": 1,
+    "explora": 2,
+    "métodos": 3,
+    "pln": 2,
+    "extrair": 1,
+    "informações": 1,
+    "relevantes": 2,
+    "notas": 1,
+    "clínicas": 1,
+    "foco": 1,
+    "identificação": 2,
+    "sintomas": 1,
+    "eventos": 1,
+    "adversos": 1,
+    "sistema": 1,
+    "recomendação": 1,
+    "integra": 1,
+    "histórico": 1,
+    "paciente": 2,
+    "literatura": 1,
+    "médica": 1,
+    "sugerir": 2,
+    "planos": 1,
+    "tratamento": 1,
+    "personalizados": 1,
+    "modelos": 5,
+    "séries": 1,
+    "temporais": 1,
+    "aplicados": 1,
+    "fisiológicos": 1,
+    "contínuos": 1,
+    "detecção": 4,
+    "anomalias": 2,
+    "previsão": 1,
+    "agravamento": 1,
+    "clínico": 1,
+    "avalia": 1,
+    "profundo": 1,
+    "auxiliar": 1,
+    "diagnóstico": 1,
+    "ultrassons": 1,
+    "ênfase": 1,
+    "treinamento": 1,
+    "poucos": 2,
+    "dados": 5,
+    "discute": 1,
+    "preservação": 1,
+    "privacidade": 1,
+    "diferencial": 1,
+    "privacy": 1,
+    "federated": 1,
+    "learning": 2,
+    "aplicadas": 1,
+    "sensíveis": 1,
+    "saúde": 1,
+    "testa": 2,
+    "estratégias": 1,
+    "transfer": 1,
+    "melhorar": 1,
+    "patologias": 1,
+    "raras": 1,
+    "exemplos": 1,
+    "disponíveis": 1,
+    "analisa": 2,
+    "fontes": 1,
+    "viés": 1,
+    "bases": 1,
+    "métricas": 2,
+    "correção": 1,
+    "preditivos": 2,
+    "desenvolve": 2,
+    "ocupação": 1,
+    "leitos": 1,
+    "otimização": 1,
+    "recursos": 1,
+    "hospitalares": 2,
+    "redução": 1,
+    "tempos": 1,
+    "espera": 1,
+    "investiga": 1,
+    "uso": 1,
+    "áudio": 1,
+    "tosse": 1,
+    "respiração": 1,
+    "automatizada": 1,
+    "respiratórias": 1,
+    "utilizando": 1,
+    "pipeline": 1,
+    "análise": 1,
+    "automática": 1,
+    "papiloscopia": 1,
+    "padrões": 3,
+    "arquitetura": 1,
+    "baseada": 1,
+    "iot": 1,
+    "captação": 1,
+    "contínua": 1,
+    "estudos": 1,
+    "clínicos": 1,
+    "desafios": 1,
+    "sincronização": 1,
+    "qualidade": 1,
+    "aplica": 1,
+    "sumarização": 1,
+    "extração": 1,
+    "conceitos-chave": 1,
+    "relatórios": 1,
+    "radiológicos": 1,
+    "facilitando": 1,
+    "triagem": 1,
+    "mecanismos": 1,
+    "aumentar": 1,
+    "explicabilidade": 1,
+    "suporte": 1,
+    "decisão": 1,
+    "clínica": 2,
+    "visando": 1,
+    "adoção": 1,
+    "profissionais": 1,
+    "abordagens": 1,
+    "visão": 1,
+    "computacional": 1,
+    "pele": 2,
+    "focando": 1,
+    "generalização": 2,
+    "diferentes": 1,
+    "tons": 1,
+    "baseados": 1,
+    "identificar": 1,
+    "fraude": 1,
+    "faturamento": 1,
+    "hospitalar": 1,
+    "aprendizagem": 1,
+    "reforço": 1,
+    "protocolos": 2,
+    "reabilitação": 1,
+    "adaptativos": 1,
+    "base": 1,
+    "evolução": 1,
+    "cria": 1,
+    "conjuntos": 1,
+    "sintéticos": 1,
+    "realistas": 1,
+    "avaliar": 2,
+    "robustez": 1,
+    "médicos": 1,
+    "cenários": 1,
+    "controlados": 1,
+    "interoperabilidade": 1,
+    "propondo": 1,
+    "compatibilidade": 1,
+    "sistemas": 1
+  },
+  "inverted": {
+    "este": {
+      "1": 1
+    },
+    "trabalho": {
+      "1": 1
+    },
+    "propõe": {
+      "1": 1,
+      "4": 1,
+      "9": 1,
+      "12": 1,
+      "17": 1
+    },
+    "modelo": {
+      "1": 1
+    },
+    "aprendizado": {
+      "1": 1,
+      "6": 1
+    },
+    "máquina": {
+      "1": 1
+    },
+    "detectar": {
+      "1": 1
+    },
+    "sinais": {
+      "1": 2,
+      "5": 1,
+      "11": 1,
+      "13": 1
+    },
+    "precoces": {
+      "1": 1
+    },
+    "doenças": {
+      "1": 1,
+      "11": 1
+    },
+    "cardíacas": {
+      "1": 1
+    },
+    "partir": {
+      "1": 1
+    },
+    "vitais": {
+      "1": 1
+    },
+    "exames": {
+      "1": 1
+    },
+    "imagem": {
+      "1": 1
+    },
+    "resultados": {
+      "1": 1
+    },
+    "mostram": {
+      "1": 1
+    },
+    "precisão": {
+      "1": 1
+    },
+    "promissora": {
+      "1": 1
+    },
+    "coortes": {
+      "1": 1
+    },
+    "simuladas": {
+      "1": 1
+    },
+    "redes": {
+      "2": 1,
+      "11": 1
+    },
+    "neurais": {
+      "2": 1,
+      "11": 1
+    },
+    "convolucionais": {
+      "2": 1
+    },
+    "são": {
+      "2": 1,
+      "5": 1
+    },
+    "utilizadas": {
+      "2": 1
+    },
+    "segmentação": {
+      "2": 1
+    },
+    "classificação": {
+      "2": 1,
+      "16": 1
+    },
+    "imagens": {
+      "2": 1,
+      "12": 1,
+      "16": 1
+    },
+    "médicas": {
+      "2": 1,
+      "9": 1
+    },
+    "artigo": {
+      "2": 1
+    },
+    "apresenta": {
+      "2": 1,
+      "13": 1
+    },
+    "arquiteturas": {
+      "2": 1,
+      "6": 1
+    },
+    "leves": {
+      "2": 1
+    },
+    "comparações": {
+      "2": 1
+    },
+    "técnicas": {
+      "2": 1,
+      "7": 1,
+      "14": 1
+    },
+    "pré-processamento": {
+      "2": 1
+    },
+    "explora": {
+      "3": 1,
+      "18": 1
+    },
+    "métodos": {
+      "3": 1,
+      "9": 1,
+      "17": 1
+    },
+    "pln": {
+      "3": 1,
+      "14": 1
+    },
+    "extrair": {
+      "3": 1
+    },
+    "informações": {
+      "3": 1
+    },
+    "relevantes": {
+      "3": 1,
+      "12": 1
+    },
+    "notas": {
+      "3": 1
+    },
+    "clínicas": {
+      "3": 1
+    },
+    "foco": {
+      "3": 1
+    },
+    "identificação": {
+      "3": 1,
+      "12": 1
+    },
+    "sintomas": {
+      "3": 1
+    },
+    "eventos": {
+      "3": 1
+    },
+    "adversos": {
+      "3": 1
+    },
+    "sistema": {
+      "4": 1
+    },
+    "recomendação": {
+      "4": 1
+    },
+    "integra": {
+      "4": 1
+    },
+    "histórico": {
+      "4": 1
+    },
+    "paciente": {
+      "4": 1,
+      "18": 1
+    },
+    "literatura": {
+      "4": 1
+    },
+    "médica": {
+      "4": 1
+    },
+    "sugerir": {
+      "4": 1,
+      "18": 1
+    },
+    "planos": {
+      "4": 1
+    },
+    "tratamento": {
+      "4": 1
+    },
+    "personalizados": {
+      "4": 1
+    },
+    "modelos": {
+      "5": 1,
+      "9": 1,
+      "10": 1,
+      "15": 1,
+      "19": 1
+    },
+    "séries": {
+      "5": 1
+    },
+    "temporais": {
+      "5": 1
+    },
+    "aplicados": {
+      "5": 1
+    },
+    "fisiológicos": {
+      "5": 1
+    },
+    "contínuos": {
+      "5": 1
+    },
+    "detecção": {
+      "5": 1,
+      "8": 1,
+      "11": 1,
+      "17": 1
+    },
+    "anomalias": {
+      "5": 1,
+      "17": 1
+    },
+    "previsão": {
+      "5": 1
+    },
+    "agravamento": {
+      "5": 1
+    },
+    "clínico": {
+      "5": 1
+    },
+    "avalia": {
+      "6": 1
+    },
+    "profundo": {
+      "6": 1
+    },
+    "auxiliar": {
+      "6": 1
+    },
+    "diagnóstico": {
+      "6": 1
+    },
+    "ultrassons": {
+      "6": 1
+    },
+    "ênfase": {
+      "6": 1
+    },
+    "treinamento": {
+      "6": 1
+    },
+    "poucos": {
+      "6": 1,
+      "8": 1
+    },
+    "dados": {
+      "6": 1,
+      "7": 1,
+      "9": 1,
+      "13": 1,
+      "19": 1
+    },
+    "discute": {
+      "7": 1
+    },
+    "preservação": {
+      "7": 1
+    },
+    "privacidade": {
+      "7": 1
+    },
+    "diferencial": {
+      "7": 1
+    },
+    "privacy": {
+      "7": 1
+    },
+    "federated": {
+      "7": 1
+    },
+    "learning": {
+      "7": 1,
+      "8": 1
+    },
+    "aplicadas": {
+      "7": 1
+    },
+    "sensíveis": {
+      "7": 1
+    },
+    "saúde": {
+      "7": 1
+    },
+    "testa": {
+      "8": 1,
+      "16": 1
+    },
+    "estratégias": {
+      "8": 1
+    },
+    "transfer": {
+      "8": 1
+    },
+    "melhorar": {
+      "8": 1
+    },
+    "patologias": {
+      "8": 1
+    },
+    "raras": {
+      "8": 1
+    },
+    "exemplos": {
+      "8": 1
+    },
+    "disponíveis": {
+      "8": 1
+    },
+    "analisa": {
+      "9": 1,
+      "20": 1
+    },
+    "fontes": {
+      "9": 1
+    },
+    "viés": {
+      "9": 1
+    },
+    "bases": {
+      "9": 1
+    },
+    "métricas": {
+      "9": 1,
+      "20": 1
+    },
+    "correção": {
+      "9": 1
+    },
+    "preditivos": {
+      "9": 1,
+      "10": 1
+    },
+    "desenvolve": {
+      "10": 1,
+      "15": 1
+    },
+    "ocupação": {
+      "10": 1
+    },
+    "leitos": {
+      "10": 1
+    },
+    "otimização": {
+      "10": 1
+    },
+    "recursos": {
+      "10": 1
+    },
+    "hospitalares": {
+      "10": 1,
+      "20": 1
+    },
+    "redução": {
+      "10": 1
+    },
+    "tempos": {
+      "10": 1
+    },
+    "espera": {
+      "10": 1
+    },
+    "investiga": {
+      "11": 1
+    },
+    "uso": {
+      "11": 1
+    },
+    "áudio": {
+      "11": 1
+    },
+    "tosse": {
+      "11": 1
+    },
+    "respiração": {
+      "11": 1
+    },
+    "automatizada": {
+      "11": 1
+    },
+    "respiratórias": {
+      "11": 1
+    },
+    "utilizando": {
+      "11": 1
+    },
+    "pipeline": {
+      "12": 1
+    },
+    "análise": {
+      "12": 1
+    },
+    "automática": {
+      "12": 1
+    },
+    "papiloscopia": {
+      "12": 1
+    },
+    "padrões": {
+      "12": 1,
+      "17": 1,
+      "20": 1
+    },
+    "arquitetura": {
+      "13": 1
+    },
+    "baseada": {
+      "13": 1
+    },
+    "iot": {
+      "13": 1
+    },
+    "captação": {
+      "13": 1
+    },
+    "contínua": {
+      "13": 1
+    },
+    "estudos": {
+      "13": 1
+    },
+    "clínicos": {
+      "13": 1
+    },
+    "desafios": {
+      "13": 1
+    },
+    "sincronização": {
+      "13": 1
+    },
+    "qualidade": {
+      "13": 1
+    },
+    "aplica": {
+      "14": 1
+    },
+    "sumarização": {
+      "14": 1
+    },
+    "extração": {
+      "14": 1
+    },
+    "conceitos-chave": {
+      "14": 1
+    },
+    "relatórios": {
+      "14": 1
+    },
+    "radiológicos": {
+      "14": 1
+    },
+    "facilitando": {
+      "14": 1
+    },
+    "triagem": {
+      "14": 1
+    },
+    "mecanismos": {
+      "15": 1
+    },
+    "aumentar": {
+      "15": 1
+    },
+    "explicabilidade": {
+      "15": 1
+    },
+    "suporte": {
+      "15": 1
+    },
+    "decisão": {
+      "15": 1
+    },
+    "clínica": {
+      "15": 1,
+      "20": 1
+    },
+    "visando": {
+      "15": 1
+    },
+    "adoção": {
+      "15": 1
+    },
+    "profissionais": {
+      "15": 1
+    },
+    "abordagens": {
+      "16": 1
+    },
+    "visão": {
+      "16": 1
+    },
+    "computacional": {
+      "16": 1
+    },
+    "pele": {
+      "16": 2
+    },
+    "focando": {
+      "16": 1
+    },
+    "generalização": {
+      "16": 1,
+      "19": 1
+    },
+    "diferentes": {
+      "16": 1
+    },
+    "tons": {
+      "16": 1
+    },
+    "baseados": {
+      "17": 1
+    },
+    "identificar": {
+      "17": 1
+    },
+    "fraude": {
+      "17": 1
+    },
+    "faturamento": {
+      "17": 1
+    },
+    "hospitalar": {
+      "17": 1
+    },
+    "aprendizagem": {
+      "18": 1
+    },
+    "reforço": {
+      "18": 1
+    },
+    "protocolos": {
+      "18": 1,
+      "20": 1
+    },
+    "reabilitação": {
+      "18": 1
+    },
+    "adaptativos": {
+      "18": 1
+    },
+    "base": {
+      "18": 1
+    },
+    "evolução": {
+      "18": 1
+    },
+    "cria": {
+      "19": 1
+    },
+    "conjuntos": {
+      "19": 1
+    },
+    "sintéticos": {
+      "19": 1
+    },
+    "realistas": {
+      "19": 1
+    },
+    "avaliar": {
+      "19": 1,
+      "20": 1
+    },
+    "robustez": {
+      "19": 1
+    },
+    "médicos": {
+      "19": 1
+    },
+    "cenários": {
+      "19": 1
+    },
+    "controlados": {
+      "19": 1
+    },
+    "interoperabilidade": {
+      "20": 1
+    },
+    "propondo": {
+      "20": 1
+    },
+    "compatibilidade": {
+      "20": 1
+    },
+    "sistemas": {
+      "20": 1
+    }
+  },
+  "docs_table": [
+    {
+      "DocId": "1",
+      "Title": "Aplicações de Aprendizado de Máquina na Detecção Precoce de Doenças Cardíacas",
+      "Authors": "Ana Silva; Bruno Costa",
+      "TotalTerms": 22
+    },
+    {
+      "DocId": "2",
+      "Title": "Redes Neurais Convolucionais para Análise de Imagens Médicas",
+      "Authors": "Carla Mendes; Diego Rocha",
+      "TotalTerms": 16
+    },
+    {
+      "DocId": "3",
+      "Title": "Processamento de Linguagem Natural para Notas Clínicas",
+      "Authors": "Eduardo Lima",
+      "TotalTerms": 13
+    },
+    {
+      "DocId": "4",
+      "Title": "Sistemas de Recomendação para Planos de Tratamento Personalizados",
+      "Authors": "Fernanda Gomes; Hugo Ribeiro",
+      "TotalTerms": 12
+    },
+    {
+      "DocId": "5",
+      "Title": "Análise de Séries Temporais para Monitoramento Remoto de Pacientes",
+      "Authors": "Igor Santos",
+      "TotalTerms": 13
+    },
+    {
+      "DocId": "6",
+      "Title": "Uso de Aprendizado Profundo em Diagnóstico por Ultrassom",
+      "Authors": "Juliana Pereira; Lucas Andrade",
+      "TotalTerms": 11
+    },
+    {
+      "DocId": "7",
+      "Title": "Privacidade e Segurança em Dados de Saúde para Modelos de IA",
+      "Authors": "Marcos Almeida",
+      "TotalTerms": 12
+    },
+    {
+      "DocId": "8",
+      "Title": "Transfer Learning para Classificação de Patologias Raras",
+      "Authors": "Natália Barbosa; Otávio Nunes",
+      "TotalTerms": 11
+    },
+    {
+      "DocId": "9",
+      "Title": "Avaliação de Viés em Modelos de Saúde Baseados em Dados",
+      "Authors": "Paula Ferreira",
+      "TotalTerms": 12
+    },
+    {
+      "DocId": "10",
+      "Title": "Modelos Preditivos para Gestão de Leitos Hospitalares",
+      "Authors": "Rafael Oliveira; Sofia Martins",
+      "TotalTerms": 11
+    },
+    {
+      "DocId": "11",
+      "Title": "Detecção de Doenças Respiratórias por Análise de Áudio",
+      "Authors": "Tiago Carvalho",
+      "TotalTerms": 13
+    },
+    {
+      "DocId": "12",
+      "Title": "Avaliação Automatizada de Exames de Papiloscopía",
+      "Authors": "Úrsula Pinto; Vitor Lopes",
+      "TotalTerms": 9
+    },
+    {
+      "DocId": "13",
+      "Title": "Uso de IoT para Coleta de Dados em Estudos Clínicos",
+      "Authors": "Wagner Dias",
+      "TotalTerms": 13
+    },
+    {
+      "DocId": "14",
+      "Title": "Análise de Texto de Relatórios Radiológicos com PLN",
+      "Authors": "Ximena Rocha; Yuri Carvalho",
+      "TotalTerms": 10
+    },
+    {
+      "DocId": "15",
+      "Title": "Sistemas de Apoio à Decisão Clínica com Explicabilidade",
+      "Authors": "Zélia Ramos",
+      "TotalTerms": 11
+    },
+    {
+      "DocId": "16",
+      "Title": "Classificação de Lesões Dermatológicas com Visão Computacional",
+      "Authors": "André Costa",
+      "TotalTerms": 12
+    },
+    {
+      "DocId": "17",
+      "Title": "Detecção de Fraudes em Sistemas de Saúde Utilizando Anomalias",
+      "Authors": "Barbara Lima",
+      "TotalTerms": 10
+    },
+    {
+      "DocId": "18",
+      "Title": "Otimização de Protocolos de Reabilitação com Aprendizado por Reforço",
+      "Authors": "Claudio Nascimento",
+      "TotalTerms": 10
+    },
+    {
+      "DocId": "19",
+      "Title": "Benchmark de Modelos Médicos em Conjuntos de Dados Sintéticos",
+      "Authors": "Daniela Pinto",
+      "TotalTerms": 12
+    },
+    {
+      "DocId": "20",
+      "Title": "Avaliação de Interoperabilidade entre Sistemas de Saúde",
+      "Authors": "Eduarda Silva; Felipe Moraes",
+      "TotalTerms": 11
+    }
+  ],
+  "docs": {
+    "1": {
+      "title": "Aplicações de Aprendizado de Máquina na Detecção Precoce de Doenças Cardíacas",
+      "authors": "Ana Silva; Bruno Costa",
+      "affiliation": "Universidade Federal de Exemplo",
+      "abstract": "Este trabalho propõe um modelo de aprendizado de máquina para detectar sinais precoces de doenças cardíacas a partir de sinais vitais e exames de imagem. Resultados mostram precisão promissora em coortes simuladas.",
+      "keywords": "aprendizado de máquina; doenças cardíacas; detecção precoce"
+    },
+    "2": {
+      "title": "Redes Neurais Convolucionais para Análise de Imagens Médicas",
+      "authors": "Carla Mendes; Diego Rocha",
+      "affiliation": "Instituto de Tecnologia Médica",
+      "abstract": "As redes neurais convolucionais são utilizadas para segmentação e classificação de imagens médicas. O artigo apresenta arquiteturas leves e comparações entre técnicas de pré-processamento.",
+      "keywords": "redes neurais; imagens médicas; segmentação"
+    },
+    "3": {
+      "title": "Processamento de Linguagem Natural para Notas Clínicas",
+      "authors": "Eduardo Lima",
+      "affiliation": "Universidade de Saúde Digital",
+      "abstract": "Explora métodos de PLN para extrair informações relevantes de notas clínicas, com foco em identificação de sintomas e eventos adversos.",
+      "keywords": "pln; notas clínicas; extração de informação"
+    },
+    "4": {
+      "title": "Sistemas de Recomendação para Planos de Tratamento Personalizados",
+      "authors": "Fernanda Gomes; Hugo Ribeiro",
+      "affiliation": "Faculdade de Ciências da Computação",
+      "abstract": "Propõe um sistema de recomendação que integra histórico do paciente e literatura médica para sugerir planos de tratamento personalizados.",
+      "keywords": "recomendação; tratamento personalizado; histórico do paciente"
+    },
+    "5": {
+      "title": "Análise de Séries Temporais para Monitoramento Remoto de Pacientes",
+      "authors": "Igor Santos",
+      "affiliation": "Centro de Pesquisa em Saúde",
+      "abstract": "Modelos de séries temporais são aplicados a sinais fisiológicos contínuos para detecção de anomalias e previsão de agravamento clínico.",
+      "keywords": "séries temporais; monitoramento remoto; anomalias"
+    },
+    "6": {
+      "title": "Uso de Aprendizado Profundo em Diagnóstico por Ultrassom",
+      "authors": "Juliana Pereira; Lucas Andrade",
+      "affiliation": "Hospital Universitário",
+      "abstract": "Avalia arquiteturas de aprendizado profundo para auxiliar diagnóstico em ultrassons, com ênfase em treinamento com poucos dados.",
+      "keywords": "ultrassom; aprendizado profundo; diagnóstico"
+    },
+    "7": {
+      "title": "Privacidade e Segurança em Dados de Saúde para Modelos de IA",
+      "authors": "Marcos Almeida",
+      "affiliation": "Instituto de Segurança de Dados",
+      "abstract": "Discute técnicas de preservação de privacidade, como diferencial privacy e federated learning, aplicadas a dados sensíveis de saúde.",
+      "keywords": "privacidade; segurança; federated learning"
+    },
+    "8": {
+      "title": "Transfer Learning para Classificação de Patologias Raras",
+      "authors": "Natália Barbosa; Otávio Nunes",
+      "affiliation": "Laboratório de Visão Computacional",
+      "abstract": "Testa estratégias de transfer learning para melhorar detecção de patologias raras com poucos exemplos disponíveis.",
+      "keywords": "transfer learning; patologias raras; classificação"
+    },
+    "9": {
+      "title": "Avaliação de Viés em Modelos de Saúde Baseados em Dados",
+      "authors": "Paula Ferreira",
+      "affiliation": "Departamento de Bioética",
+      "abstract": "Analisa fontes de viés em bases de dados médicas e propõe métricas e métodos de correção para modelos preditivos.",
+      "keywords": "viés; ética; modelos preditivos"
+    },
+    "10": {
+      "title": "Modelos Preditivos para Gestão de Leitos Hospitalares",
+      "authors": "Rafael Oliveira; Sofia Martins",
+      "affiliation": "Escola de Administração em Saúde",
+      "abstract": "Desenvolve modelos preditivos de ocupação de leitos para otimização de recursos hospitalares e redução de tempos de espera.",
+      "keywords": "gestão; leitos; predição"
+    },
+    "11": {
+      "title": "Detecção de Doenças Respiratórias por Análise de Áudio",
+      "authors": "Tiago Carvalho",
+      "affiliation": "Universidade de Engenharia Biomédica",
+      "abstract": "Investiga o uso de sinais de áudio (tosse, respiração) para detecção automatizada de doenças respiratórias utilizando redes neurais.",
+      "keywords": "áudio; doenças respiratórias; classificação"
+    },
+    "12": {
+      "title": "Avaliação Automatizada de Exames de Papiloscopía",
+      "authors": "Úrsula Pinto; Vitor Lopes",
+      "affiliation": "Centro de Ciências Forenses",
+      "abstract": "Propõe um pipeline para análise automática de imagens de papiloscopia e identificação de padrões relevantes.",
+      "keywords": "imagem; papiloscopia; análise automatizada"
+    },
+    "13": {
+      "title": "Uso de IoT para Coleta de Dados em Estudos Clínicos",
+      "authors": "Wagner Dias",
+      "affiliation": "Laboratório de Sistemas Embarcados",
+      "abstract": "Apresenta arquitetura baseada em IoT para captação contínua de sinais em estudos clínicos e desafios de sincronização e qualidade de dados.",
+      "keywords": "iot; estudos clínicos; qualidade de dados"
+    },
+    "14": {
+      "title": "Análise de Texto de Relatórios Radiológicos com PLN",
+      "authors": "Ximena Rocha; Yuri Carvalho",
+      "affiliation": "Instituto de Radiologia",
+      "abstract": "Aplica técnicas de PLN para sumarização e extração de conceitos-chave de relatórios radiológicos, facilitando triagem.",
+      "keywords": "pln; radiologia; sumarização"
+    },
+    "15": {
+      "title": "Sistemas de Apoio à Decisão Clínica com Explicabilidade",
+      "authors": "Zélia Ramos",
+      "affiliation": "Faculdade de Medicina",
+      "abstract": "Desenvolve mecanismos para aumentar a explicabilidade de modelos de suporte à decisão clínica, visando adoção pelos profissionais.",
+      "keywords": "explicabilidade; decisão clínica; IA"
+    },
+    "16": {
+      "title": "Classificação de Lesões Dermatológicas com Visão Computacional",
+      "authors": "André Costa",
+      "affiliation": "Clínica Dermatológica Experimental",
+      "abstract": "Testa abordagens de visão computacional para classificação de imagens de pele, focando em generalização para diferentes tons de pele.",
+      "keywords": "dermatologia; visão computacional; classificação"
+    },
+    "17": {
+      "title": "Detecção de Fraudes em Sistemas de Saúde Utilizando Anomalias",
+      "authors": "Barbara Lima",
+      "affiliation": "Escritório de Auditoria",
+      "abstract": "Propõe métodos baseados em detecção de anomalias para identificar padrões de fraude em faturamento hospitalar.",
+      "keywords": "fraude; anomalias; auditoria"
+    },
+    "18": {
+      "title": "Otimização de Protocolos de Reabilitação com Aprendizado por Reforço",
+      "authors": "Claudio Nascimento",
+      "affiliation": "Centro de Reabilitação",
+      "abstract": "Explora aprendizagem por reforço para sugerir protocolos de reabilitação adaptativos com base em evolução do paciente.",
+      "keywords": "reabilitação; reforço; otimização"
+    },
+    "19": {
+      "title": "Benchmark de Modelos Médicos em Conjuntos de Dados Sintéticos",
+      "authors": "Daniela Pinto",
+      "affiliation": "Laboratório de Dados Sintéticos",
+      "abstract": "Cria conjuntos de dados sintéticos realistas para avaliar robustez e generalização de modelos médicos em cenários controlados.",
+      "keywords": "dados sintéticos; benchmark; robustez"
+    },
+    "20": {
+      "title": "Avaliação de Interoperabilidade entre Sistemas de Saúde",
+      "authors": "Eduarda Silva; Felipe Moraes",
+      "affiliation": "Centro de Estudos em Sistemas de Saúde",
+      "abstract": "Analisa padrões e protocolos para interoperabilidade clínica, propondo métricas para avaliar compatibilidade entre sistemas hospitalares.",
+      "keywords": "interoperabilidade; sistemas de saúde; padrões"
+    }
+  },
+  "last_id": 20
+}
